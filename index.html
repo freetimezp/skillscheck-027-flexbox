@@ -1,18 +1,902 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<body>
-    start
+        <meta name="theme-color" content="#fff8e9" />
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <meta
+            name="description"
+            content="Test your CSS Flexbox alignment skills with this interactive frontend challenge."
+        />
 
+        <title>SKILLS CHECK 027 — Flexbox Alignment</title>
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@400;500;600;700;800;900;1000&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/style.css" />
+
+        <!-- Scripts -->
+        <script src="./assets/js/main.js" defer></script>
+    </head>
+
+    <body>
+        <!-- =========================================
+             DECORATIVE BACKGROUND
+        ========================================== -->
+
+        <div class="background-art" aria-hidden="true">
+            <div class="art-shape art-shape--one"></div>
+            <div class="art-shape art-shape--two"></div>
+            <div class="art-shape art-shape--three"></div>
+            <div class="art-dots"></div>
+        </div>
+
+        <!-- =========================================
+             APP SHELL
+        ========================================== -->
+
+        <div class="app-shell">
+            <!-- =====================================
+                 SIDEBAR
+            ====================================== -->
+
+            <aside class="sidebar" id="sidebar">
+                <a href="#top" class="sidebar-brand">
+                    <span class="brand-mark">
+                        <i class="fa-solid fa-shapes"></i>
+                    </span>
+
+                    <span class="brand-copy">
+                        <strong>CODE CLUB</strong>
+                        <small>SKILLS LAB</small>
+                    </span>
+                </a>
+
+                <div class="sidebar-section">
+                    <span class="sidebar-label">YOUR WORKSHOP</span>
+
+                    <nav class="sidebar-nav" aria-label="Main navigation">
+                        <a href="#overview" class="sidebar-link active">
+                            <span class="sidebar-link-icon">
+                                <i class="fa-solid fa-house"></i>
+                            </span>
+
+                            <span>Overview</span>
+                        </a>
+
+                        <a href="#challenge" class="sidebar-link">
+                            <span class="sidebar-link-icon">
+                                <i class="fa-solid fa-puzzle-piece"></i>
+                            </span>
+
+                            <span>Challenge</span>
+                        </a>
+
+                        <a href="#reference" class="sidebar-link">
+                            <span class="sidebar-link-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </span>
+
+                            <span>Quick reference</span>
+                        </a>
+
+                        <a href="#history" class="sidebar-link">
+                            <span class="sidebar-link-icon">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </span>
+
+                            <span>Your attempts</span>
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Sidebar lesson card -->
+
+                <div class="sidebar-lesson-card">
+                    <span class="lesson-card-sticker">
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+
+                    <span class="lesson-card-label">CURRENT MISSION</span>
+
+                    <strong>Flexbox<br />Alignment</strong>
+
+                    <p>Learn how to move your elements in two directions.</p>
+
+                    <div class="lesson-card-number">
+                        <span>SKILLS CHECK</span>
+                        <strong>027</strong>
+                    </div>
+                </div>
+
+                <div class="sidebar-bottom">
+                    <div class="sidebar-status">
+                        <span class="status-dot"></span>
+                        <span>PROGRESS SAVED LOCALLY</span>
+                    </div>
+
+                    <span class="sidebar-version">FRONTEND LAB / 027</span>
+                </div>
+            </aside>
+
+            <!-- =====================================
+                 MAIN APP
+            ====================================== -->
+
+            <main class="main-content" id="top">
+                <!-- TOPBAR -->
+
+                <header class="topbar">
+                    <div class="topbar-left">
+                        <button
+                            class="menu-toggle"
+                            id="menuToggle"
+                            type="button"
+                            aria-label="Open navigation"
+                            aria-expanded="false"
+                            aria-controls="sidebar"
+                        >
+                            <span></span>
+                            <span></span>
+                        </button>
+
+                        <div class="breadcrumb">
+                            <span>SKILLS LAB</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                            <strong>027 / FLEXBOX</strong>
+                        </div>
+                    </div>
+
+                    <div class="topbar-right">
+                        <span class="topbar-level">
+                            <i class="fa-solid fa-bolt"></i>
+                            PRACTICE MODE
+                        </span>
+
+                        <span class="topbar-number">027</span>
+                    </div>
+                </header>
+
+                <!-- =================================
+                     01. OVERVIEW
+                ================================== -->
+
+                <section class="hero-section" id="overview">
+                    <div class="hero-copy">
+                        <div class="hero-eyebrow">
+                            <span class="eyebrow-icon">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </span>
+
+                            <span>CSS LAYOUT CHALLENGE</span>
+
+                            <span class="eyebrow-line"></span>
+
+                            <span>LEVEL 027</span>
+                        </div>
+
+                        <h1>
+                            FLEXBOX
+                            <span>ALIGNMENT!</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Ready to become the boss of your layout? Master the
+                            main axis, cross axis, and learn how to position
+                            every flex item perfectly.
+                        </p>
+
+                        <div class="hero-meta">
+                            <div class="hero-meta-item">
+                                <i class="fa-regular fa-circle-question"></i>
+                                <span>20 QUESTIONS</span>
+                            </div>
+
+                            <div class="hero-meta-item">
+                                <i class="fa-regular fa-clock"></i>
+                                <span>SELF PACED</span>
+                            </div>
+
+                            <div class="hero-meta-item">
+                                <i class="fa-solid fa-check-double"></i>
+                                <span>MULTIPLE ANSWERS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual" aria-hidden="true">
+                        <div class="hero-visual-label">
+                            <span class="visual-label-dot"></span>
+                            ALIGNMENT LAB
+                        </div>
+
+                        <div class="hero-visual-board">
+                            <div class="visual-axis visual-axis--horizontal">
+                                <span>MAIN AXIS</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                            <div class="visual-axis visual-axis--vertical">
+                                <span>CROSS AXIS</span>
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </div>
+
+                            <div class="visual-flex-box">
+                                <div
+                                    class="visual-flex-item visual-flex-item--one"
+                                >
+                                    01
+                                </div>
+
+                                <div
+                                    class="visual-flex-item visual-flex-item--two"
+                                >
+                                    02
+                                </div>
+
+                                <div
+                                    class="visual-flex-item visual-flex-item--three"
+                                >
+                                    03
+                                </div>
+                            </div>
+
+                            <div class="visual-sticker">
+                                <i class="fa-solid fa-star"></i>
+                                FLEX!
+                            </div>
+                        </div>
+
+                        <div class="hero-visual-caption">
+                            <span>MOVE IT.</span>
+                            <span>ALIGN IT.</span>
+                            <span>MASTER IT.</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                     02. LEARNING OBJECTIVES
+                ================================== -->
+
+                <section class="mission-section">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-kicker">BEFORE YOU START</span>
+                            <h2>Your mission</h2>
+                        </div>
+
+                        <span class="mission-badge">
+                            <i class="fa-solid fa-flag"></i>
+                            3 SKILLS
+                        </span>
+                    </div>
+
+                    <div class="mission-grid">
+                        <article class="mission-card mission-card--orange">
+                            <span class="mission-number">01</span>
+
+                            <div class="mission-icon">
+                                <i class="fa-solid fa-arrows-left-right"></i>
+                            </div>
+
+                            <h3>Main axis</h3>
+
+                            <p>
+                                Understand how flex-direction determines the
+                                direction of the main axis.
+                            </p>
+
+                            <code>justify-content</code>
+                        </article>
+
+                        <article class="mission-card mission-card--blue">
+                            <span class="mission-number">02</span>
+
+                            <div class="mission-icon">
+                                <i class="fa-solid fa-arrows-up-down"></i>
+                            </div>
+
+                            <h3>Cross axis</h3>
+
+                            <p>
+                                Learn how to align flex items across the main
+                                axis.
+                            </p>
+
+                            <code>align-items</code>
+                        </article>
+
+                        <article class="mission-card mission-card--purple">
+                            <span class="mission-number">03</span>
+
+                            <div class="mission-icon">
+                                <i class="fa-solid fa-cubes"></i>
+                            </div>
+
+                            <h3>Real layouts</h3>
+
+                            <p>
+                                Choose the right properties to solve practical
+                                layout problems.
+                            </p>
+
+                            <code>display: flex</code>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- =================================
+                     03. QUICK REFERENCE
+                ================================== -->
+
+                <section class="reference-section" id="reference">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-kicker">CHEAT SHEET</span>
+                            <h2>Remember the axes</h2>
+                        </div>
+
+                        <span class="reference-label">
+                            <i class="fa-solid fa-bookmark"></i>
+                            QUICK REFERENCE
+                        </span>
+                    </div>
+
+                    <div class="reference-grid">
+                        <article class="reference-card reference-card--main">
+                            <div class="reference-card-top">
+                                <span class="reference-icon">
+                                    <i
+                                        class="fa-solid fa-arrows-left-right"
+                                    ></i>
+                                </span>
+
+                                <span class="reference-tag">MAIN AXIS</span>
+                            </div>
+
+                            <h3>justify-content</h3>
+
+                            <p>
+                                Controls how flex items are positioned along the
+                                main axis.
+                            </p>
+
+                            <div class="reference-code">
+                                <span>.container {</span>
+                                <strong>justify-content: center;</strong>
+                                <span>}</span>
+                            </div>
+                        </article>
+
+                        <article class="reference-card reference-card--cross">
+                            <div class="reference-card-top">
+                                <span class="reference-icon">
+                                    <i class="fa-solid fa-arrows-up-down"></i>
+                                </span>
+
+                                <span class="reference-tag">CROSS AXIS</span>
+                            </div>
+
+                            <h3>align-items</h3>
+
+                            <p>
+                                Controls how flex items are aligned across the
+                                cross axis.
+                            </p>
+
+                            <div class="reference-code">
+                                <span>.container {</span>
+                                <strong>align-items: center;</strong>
+                                <span>}</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="reference-note">
+                        <span class="reference-note-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </span>
+
+                        <p>
+                            <strong>Remember:</strong>
+                            When flex-direction changes, the main axis changes
+                            too. The cross axis always runs perpendicular to it.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- =================================
+                     04. QUIZ CHALLENGE
+                ================================== -->
+
+                <section class="challenge-section" id="challenge">
+                    <div class="challenge-heading">
+                        <div>
+                            <span class="section-kicker">TIME TO PRACTICE</span>
+                            <h2>Let's test your skills!</h2>
+
+                            <p>
+                                Read carefully, select your answers, and collect
+                                all the points.
+                            </p>
+                        </div>
+
+                        <div class="challenge-sticker">
+                            <i class="fa-solid fa-trophy"></i>
+                            <span>YOU<br />GOT THIS!</span>
+                        </div>
+                    </div>
+
+                    <!-- Quiz workspace -->
+
+                    <div class="quiz-workspace">
+                        <!-- Quiz main column -->
+
+                        <div class="quiz-main">
+                            <div class="quiz-card" id="quizCard">
+                                <!-- Quiz top information -->
+
+                                <div class="quiz-card-header">
+                                    <div class="quiz-card-label">
+                                        <span class="quiz-live-dot"></span>
+                                        <span>YOUR CHALLENGE</span>
+                                    </div>
+
+                                    <span class="question-counter">
+                                        QUESTION
+                                        <strong id="questionNumber">01</strong>
+                                        <span>/ 20</span>
+                                    </span>
+                                </div>
+
+                                <!-- Progress -->
+
+                                <div class="quiz-progress">
+                                    <div class="quiz-progress-track">
+                                        <div
+                                            class="quiz-progress-fill"
+                                            id="progressFill"
+                                        ></div>
+                                    </div>
+
+                                    <div class="quiz-progress-info">
+                                        <span id="progressText">
+                                            0% COMPLETED
+                                        </span>
+
+                                        <span id="answeredCount">
+                                            0 / 20 ANSWERED
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Question content -->
+
+                                <div class="question-content">
+                                    <div class="question-tags">
+                                        <span
+                                            class="question-type"
+                                            id="questionType"
+                                        >
+                                            SINGLE ANSWER
+                                        </span>
+
+                                        <span
+                                            class="question-difficulty"
+                                            id="questionDifficulty"
+                                        >
+                                            BASIC
+                                        </span>
+                                    </div>
+
+                                    <h3
+                                        class="question-title"
+                                        id="questionText"
+                                    >
+                                        Loading your first challenge...
+                                    </h3>
+
+                                    <p
+                                        class="question-description"
+                                        id="questionHint"
+                                    >
+                                        Choose the correct answer below.
+                                    </p>
+
+                                    <!-- Dynamic answer options -->
+
+                                    <div
+                                        class="answer-list"
+                                        id="questionOptions"
+                                        aria-label="Answer options"
+                                    ></div>
+
+                                    <!-- Answer feedback -->
+
+                                    <div
+                                        class="answer-feedback"
+                                        id="answerFeedback"
+                                        aria-live="polite"
+                                        hidden
+                                    >
+                                        <div class="feedback-icon">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+
+                                        <div class="feedback-content">
+                                            <strong id="feedbackTitle">
+                                                Correct answer!
+                                            </strong>
+
+                                            <p id="feedbackText">Great job!</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Quiz actions -->
+
+                                <div class="quiz-card-footer">
+                                    <button
+                                        class="button button--secondary"
+                                        id="skipQuestion"
+                                        type="button"
+                                    >
+                                        <i class="fa-solid fa-forward"></i>
+                                        Skip
+                                    </button>
+
+                                    <div class="quiz-footer-right">
+                                        <button
+                                            class="button button--check"
+                                            id="checkAnswer"
+                                            type="button"
+                                        >
+                                            Check answer
+                                            <i
+                                                class="fa-solid fa-arrow-right"
+                                            ></i>
+                                        </button>
+
+                                        <button
+                                            class="button button--primary"
+                                            id="nextQuestion"
+                                            type="button"
+                                            hidden
+                                        >
+                                            Next question
+                                            <i
+                                                class="fa-solid fa-arrow-right"
+                                            ></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Quiz rules -->
+
+                            <div class="quiz-tip">
+                                <span class="quiz-tip-icon">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                </span>
+
+                                <p>
+                                    Some questions have more than one correct
+                                    answer. Look for the
+                                    <strong>multiple answers</strong>
+                                    label before making your selection.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Quiz sidebar -->
+
+                        <aside class="quiz-sidebar">
+                            <!-- Question map -->
+
+                            <div class="question-map-card">
+                                <div class="sidebar-card-heading">
+                                    <div>
+                                        <span class="sidebar-card-kicker">
+                                            YOUR PROGRESS
+                                        </span>
+
+                                        <h3>Question map</h3>
+                                    </div>
+
+                                    <span class="map-count" id="mapCount">
+                                        0/20
+                                    </span>
+                                </div>
+
+                                <p class="question-map-description">
+                                    Track your journey through all challenges.
+                                </p>
+
+                                <div
+                                    class="question-map"
+                                    id="questionMap"
+                                    aria-label="Question navigation"
+                                ></div>
+
+                                <div class="map-legend">
+                                    <span>
+                                        <i
+                                            class="legend-dot legend-dot--current"
+                                        ></i>
+                                        Current
+                                    </span>
+
+                                    <span>
+                                        <i
+                                            class="legend-dot legend-dot--done"
+                                        ></i>
+                                        Answered
+                                    </span>
+
+                                    <span>
+                                        <i
+                                            class="legend-dot legend-dot--empty"
+                                        ></i>
+                                        Not answered
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Score card -->
+
+                            <div class="score-card">
+                                <div class="score-card-icon">
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+
+                                <span class="score-card-label">
+                                    YOUR CURRENT SCORE
+                                </span>
+
+                                <strong id="currentScore">0</strong>
+
+                                <span class="score-card-caption">
+                                    POINTS COLLECTED
+                                </span>
+
+                                <div class="score-card-decoration">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                            <!-- Reset -->
+
+                            <button
+                                class="restart-button"
+                                id="restartQuiz"
+                                type="button"
+                            >
+                                <i class="fa-solid fa-rotate-right"></i>
+                                Restart challenge
+                            </button>
+                        </aside>
+                    </div>
+                </section>
+
+                <!-- =================================
+                     05. RESULTS
+                ================================== -->
+
+                <section class="results-section" id="resultsSection" hidden>
+                    <div class="results-card">
+                        <div class="results-decoration" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="results-icon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+
+                        <span class="section-kicker">
+                            CHALLENGE COMPLETED
+                        </span>
+
+                        <h2 id="resultTitle">Great work!</h2>
+
+                        <p id="resultMessage">
+                            You've completed the Flexbox alignment challenge.
+                        </p>
+
+                        <div class="results-score">
+                            <strong id="finalScore">0%</strong>
+                            <span>YOUR FINAL SCORE</span>
+                        </div>
+
+                        <div class="results-stats">
+                            <div class="result-stat">
+                                <strong id="correctAnswers">0</strong>
+                                <span>CORRECT</span>
+                            </div>
+
+                            <div class="result-stat">
+                                <strong id="incorrectAnswers">0</strong>
+                                <span>INCORRECT</span>
+                            </div>
+
+                            <div class="result-stat">
+                                <strong id="totalAnswered">0</strong>
+                                <span>ANSWERED</span>
+                            </div>
+                        </div>
+
+                        <div class="results-actions">
+                            <button
+                                class="button button--primary"
+                                id="reviewAnswers"
+                                type="button"
+                            >
+                                <i class="fa-solid fa-list-check"></i>
+                                Review answers
+                            </button>
+
+                            <button
+                                class="button button--secondary"
+                                id="tryAgain"
+                                type="button"
+                            >
+                                <i class="fa-solid fa-rotate-right"></i>
+                                Try again
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                     06. ANSWER REVIEW
+                ================================== -->
+
+                <section class="review-section" id="reviewSection" hidden>
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-kicker"
+                                >LEARN FROM YOUR ANSWERS</span
+                            >
+                            <h2>Answer review</h2>
+                        </div>
+
+                        <span class="review-count" id="reviewCount">
+                            20 QUESTIONS
+                        </span>
+                    </div>
+
+                    <div class="review-list" id="reviewList"></div>
+
+                    <button
+                        class="button button--primary review-restart"
+                        id="reviewRestart"
+                        type="button"
+                    >
+                        <i class="fa-solid fa-rotate-right"></i>
+                        Start another attempt
+                    </button>
+                </section>
+
+                <!-- =================================
+                     07. ATTEMPT HISTORY
+                ================================== -->
+
+                <section class="history-section" id="history">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-kicker"
+                                >YOUR PERSONAL DASHBOARD</span
+                            >
+                            <h2>Previous attempts</h2>
+                        </div>
+
+                        <span class="history-storage">
+                            <i class="fa-solid fa-database"></i>
+                            SAVED LOCALLY
+                        </span>
+                    </div>
+
+                    <div class="history-card">
+                        <div class="history-summary">
+                            <div class="history-summary-item">
+                                <span>TOTAL ATTEMPTS</span>
+                                <strong id="historyAttempts">0</strong>
+                            </div>
+
+                            <div class="history-summary-item">
+                                <span>BEST SCORE</span>
+                                <strong id="historyBest">0%</strong>
+                            </div>
+
+                            <div class="history-summary-item">
+                                <span>AVERAGE SCORE</span>
+                                <strong id="historyAverage">0%</strong>
+                            </div>
+                        </div>
+
+                        <div class="history-list" id="historyList">
+                            <div class="history-empty" id="historyEmpty">
+                                <span class="history-empty-icon">
+                                    <i class="fa-solid fa-rocket"></i>
+                                </span>
+
+                                <strong>Your journey starts here!</strong>
+
+                                <p>
+                                    Complete your first challenge to see your
+                                    results and progress.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="history-footer">
+                            <span>
+                                <i class="fa-solid fa-shield-halved"></i>
+                                YOUR RESULTS STAY IN THIS BROWSER
+                            </span>
+
+                            <button
+                                class="clear-history-button"
+                                id="clearHistory"
+                                type="button"
+                            >
+                                Clear history
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                     FOOTER
+                ================================== -->
+
+                <footer class="footer">
+                    <a href="#top" class="footer-brand">
+                        <span class="footer-brand-icon">
+                            <i class="fa-solid fa-shapes"></i>
+                        </span>
+
+                        <strong>CODE CLUB</strong>
+                    </a>
+
+                    <p>Keep experimenting. Keep learning. Keep creating.</p>
+
+                    <span class="footer-code">
+                        SKILLS CHECK 027 / FLEXBOX
+                    </span>
+                </footer>
+            </main>
+        </div>
+
+        <!-- =========================================
+             MOBILE OVERLAY
+        ========================================== -->
+
+        <div
+            class="sidebar-overlay"
+            id="sidebarOverlay"
+            aria-hidden="true"
+        ></div>
+    </body>
 </html>
